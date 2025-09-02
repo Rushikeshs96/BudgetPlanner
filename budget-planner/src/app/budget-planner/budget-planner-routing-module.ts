@@ -3,11 +3,18 @@ import { RouterModule, Routes } from '@angular/router';
 import { Login } from './login/login';
 import { SideNav } from './side-nav/side-nav';
 import { Dashboard } from './dashboard/dashboard';
+import { Income } from './income/income';
+import { Expense } from './expense/expense';
+import { Todo } from './todo/todo';
 
 const routes: Routes = [
   {path : 'login', component : Login},
   {path: 'side-nav',component:SideNav},
-  {path:'dashboard', component:Dashboard}
+  {path:'dashboard', component:Dashboard},
+  {path:'income', component:Income},
+  {path:'expense', component:Expense},
+  {path:'todo',component:Todo}
+
 ];
 
 @NgModule({
